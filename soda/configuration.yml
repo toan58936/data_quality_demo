@@ -1,0 +1,3 @@
+data_source orders_csv:
+  type: duckdb
+  path: "data/orders.duckdb"

@@ -1,0 +1,15 @@
+checks for orders:
+  - row_count > 0
+
+  - missing_count(order_id) = 0
+
+  - missing_count(amount) = 0
+
+  - invalid_count(amount) = 0:
+      valid min: 0
+
+  - invalid_count(status) = 0:
+      valid values:
+        - completed
+        - pending
+        - cancelled
